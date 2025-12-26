@@ -1,0 +1,3595 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <meta charset="utf-8">
+        <title>Maru Dry Fruits Bazaar</title>
+        <meta content="width=device-width, initial-scale=1.0" name="viewport">
+        <meta content="" name="keywords">
+        <meta content="" name="description">
+ 
+        <!-- Google Web Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600&family=Raleway:wght@600;800&display=swap" rel="stylesheet"> 
+
+        <!-- Icon Font Stylesheet -->
+        <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"/>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+        <!-- Libraries Stylesheet -->
+        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
+        <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+
+        <!-- Customized Bootstrap Stylesheet -->
+        <link href="css/bootstrap.min.css" rel="stylesheet">
+   
+        <!-- Template Stylesheet -->
+        <link href="css/style.css" rel="stylesheet">
+        
+        <style>      
+        /* Carousel Custom Styles */
+.carousel-control-prev, .carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: rgba(0, 0, 0, 0.5);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.7;
+    transition: all 0.3s ease;
+}
+
+.carousel-control-prev:hover, .carousel-control-next:hover {
+    opacity: 1;
+    background: rgba(0, 0, 0, 0.8);
+}
+
+.carousel-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    margin: 0 5px;
+    border: 2px solid #fff;
+    background-color: transparent;
+}
+
+.carousel-indicators button.active {
+    background-color: #ffc107;
+}
+
+/* Card Hover Effects */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Footer Links Hover */
+.btn-link.text-white-50:hover {
+    color: #ffc107 !important;
+    transform: translateX(5px);
+    transition: all 0.3s ease;
+}
+
+/* Button Hover Effects */
+.btn-warning {
+    background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 193, 7, 0.4);
+}
+<!-- Add this CSS for hover effects -->
+.bestseller-products {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    position: relative;
+}
+
+.product-card {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.08) !important;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+    border-color: #0d6efd20 !important;
+}
+
+.product-image {
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-image-container {
+    overflow: hidden;
+}
+
+.rating-badge {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.section-title::before {
+    content: '';
+    position: absolute;
+    width: 80px;
+    height: 4px;
+    background: linear-gradient(90deg, #0d6efd, #198754);
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 2px;
+}
+.bestseller-products {
+    background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+    position: relative;
+}
+
+/* Fixed Row Structure */
+.row-cols-1 > * {
+    width: 100%;
+}
+
+@media (min-width: 576px) {
+    .row-cols-sm-2 > * {
+        width: 50%;
+    }
+}
+
+@media (min-width: 768px) {
+    .row-cols-md-3 > * {
+        width: 33.333333%;
+    }
+}
+
+@media (min-width: 992px) {
+    .row-cols-lg-4 > * {
+        width: 25%;
+    }
+}
+
+.product-card {
+    transition: all 0.3s ease;
+    border: 1px solid rgba(0,0,0,0.08) !important;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1) !important;
+    border-color: #0d6efd20 !important;
+}
+
+.product-image {
+    transition: transform 0.5s ease;
+}
+
+.product-card:hover .product-image {
+    transform: scale(1.05);
+}
+
+.product-image-container {
+    overflow: hidden;
+}
+
+.rating-badge {
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0b5ed7, #0a58ca);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+.btn-outline-primary {
+    border-width: 2px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    color: white !important;
+    border-color: #0d6efd;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(13, 110, 253, 0.2);
+}
+
+.g-4 {
+    --bs-gutter-x: 1.5rem;
+    --bs-gutter-y: 1.5rem;
+}
+
+/* Ensure columns are side by side */
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-right: calc(-0.5 * var(--bs-gutter-x));
+    margin-left: calc(-0.5 * var(--bs-gutter-x));
+}
+
+.col {
+    flex: 1 0 0%;
+    padding-right: calc(var(--bs-gutter-x) * 0.5);
+    padding-left: calc(var(--bs-gutter-x) * 0.5);
+    margin-bottom: var(--bs-gutter-y);
+}
+
+@media (max-width: 768px) {
+    .display-5 {
+        font-size: 2rem;
+    }
+    
+    .product-card {
+        margin-bottom: 1rem;
+    }
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #0b5ed7, #0a58ca);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(13, 110, 253, 0.3);
+}
+
+.btn-outline-primary {
+    border-width: 2px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-primary:hover {
+    background: linear-gradient(135deg, #0d6efd, #0b5ed7);
+    color: white !important;
+    border-color: #0d6efd;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 20px rgba(13, 110, 253, 0.2);
+}
+
+@media (max-width: 768px) {
+    .display-5 {
+        font-size: 2rem;
+    }
+    
+    .product-card {
+        margin-bottom: 1.5rem;
+    }
+}
+
+
+
+    .featurs-item {
+        position: relative;
+        cursor: pointer;
+    }
+
+    .featurs-item:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 30px rgba(210, 105, 30, 0.3),
+                    0 0 40px rgba(255, 215, 0, 0.2);
+        border-color: rgba(255, 215, 0, 0.5) !important;
+    }
+
+    .featurs-item:hover .featurs-icon {
+        transform: scale(1.1) rotate(5deg);
+        box-shadow: 0 0 30px rgba(255, 215, 0, 0.7),
+                    0 0 40px rgba(210, 105, 30, 0.4),
+                    inset 0 2px 10px rgba(255, 255, 255, 0.3) !important;
+    }
+
+    .featurs-item:hover .position-absolute:first-child {
+        opacity: 1;
+    }
+
+    .featurs-item:hover .position-absolute:last-child {
+        border-color: rgba(255, 215, 0, 0.8) !important;
+        box-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    }
+
+    .featurs-item:hover h5 {
+        text-shadow: 0 0 10px rgba(255, 215, 0, 0.7),
+                     0 0 20px rgba(255, 215, 0, 0.4) !important;
+        color: #FFD700 !important;
+    }
+
+    .featurs-item:hover p {
+        color: #FFFFFF !important;
+        text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    /* Animation for icons */
+    @keyframes iconPulse {
+        0% {
+            box-shadow: 0 0 20px rgba(210, 105, 30, 0.5);
+        }
+        50% {
+            box-shadow: 0 0 30px rgba(255, 215, 0, 0.7);
+        }
+        100% {
+            box-shadow: 0 0 20px rgba(210, 105, 30, 0.5);
+        }
+    }
+
+    .featurs-icon {
+        animation: iconPulse 3s infinite;
+    }
+
+    /* Responsive adjustments */
+    @media (max-width: 768px) {
+        .featurs-item {
+            margin-bottom: 20px;
+        }
+        
+        .featurs-icon {
+            width: 60px !important;
+            height: 60px !important;
+        }
+        
+        .featurs-icon i {
+            font-size: 1.5rem !important;
+        }
+    }
+
+  </style>  
+
+<!-- FIXED FOOTER STYLES -->
+<style>
+    /* Fix body and html height */
+    html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        overflow-x: hidden;
+    }
+    
+    .wrapper {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .main-content {
+        flex: 1 0 auto;
+    }
+    
+    /* Footer Styles - Fixed Full Width */
+    .footer-container {
+        width: 100%;
+        margin: 0;
+        padding: 0;
+        background: linear-gradient(135deg, #2c1810 0%, #3d2415 30%, #2c1810 100%);
+        border-top: 3px solid rgba(210, 105, 30, 0.5);
+    }
+    
+    .footer-content {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 3rem 15px;
+    }
+    
+    /* Newsletter Section - Full Width */
+    .newsletter-section {
+        background: rgba(0, 0, 0, 0.2);
+        padding: 2rem;
+        border-radius: 15px;
+        margin-bottom: 3rem;
+        border: 2px solid rgba(255, 215, 0, 0.3);
+    }
+    
+    /* Footer Grid */
+    .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 2rem;
+        margin-bottom: 2rem;
+    }
+    
+    /* Footer Links */
+    .footer-links {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+    
+    .footer-links li {
+        margin-bottom: 0.75rem;
+    }
+    
+    .footer-links a {
+        color: rgba(255, 255, 255, 0.7);
+        text-decoration: none;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+    }
+    
+    .footer-links a:hover {
+        color: #FFD700;
+        transform: translateX(5px);
+    }
+    
+    /* Contact Info */
+    .contact-info {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .contact-item {
+        display: flex;
+        align-items: flex-start;
+        gap: 1rem;
+        color: rgba(255, 255, 255, 0.8);
+    }
+    
+    .contact-item i {
+        color: #FFD700;
+        margin-top: 0.25rem;
+    }
+    
+    /* Social Media Icons */
+    .social-icons {
+        display: flex;
+        gap: 1rem;
+        justify-content: center;
+        margin-top: 2rem;
+        flex-wrap: wrap;
+    }
+    
+    .social-icon {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        background: rgba(255, 255, 255, 0.1);
+        border: 2px solid rgba(255, 215, 0, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #FFD700;
+        text-decoration: none;
+        transition: all 0.3s ease;
+    }
+    
+    .social-icon:hover {
+        background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+        color: #2c1810;
+        transform: translateY(-3px);
+        box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+    }
+    
+    /* Payment Methods */
+    .payment-methods {
+        max-width: 250px;
+        margin-top: 1.5rem;
+        border-radius: 8px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+    }
+    
+    /* Copyright */
+    .copyright-section {
+        background: linear-gradient(135deg, #1a0f0a 0%, #2c1810 100%);
+        border-top: 1px solid rgba(210, 105, 30, 0.3);
+        padding: 1.5rem 15px;
+        text-align: center;
+        color: rgba(255, 255, 255, 0.7);
+        width: 100%;
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .footer-content {
+            padding: 2rem 15px;
+        }
+        
+        .newsletter-section {
+            padding: 1.5rem;
+        }
+        
+        .footer-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .social-icons {
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+    }
+    
+    @media (min-width: 1200px) {
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+    }
+    /* Font Import */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+/* Custom Font Class */
+.chunkfive-font {
+    font-family: 'ChunkFive-Regular', 'Playfair Display', serif;
+}
+
+/* Color Variables */
+:root {
+    --premium-brown: #8B4513;
+    --premium-green: #2c3e2c;
+    --luxury-gold: #D4AF37;
+    --light-cream: #f8f5f0;
+    --gradient-premium: linear-gradient(135deg, #2c3e2c 0%, #8B4513 100%);
+    --gradient-luxury: linear-gradient(135deg, #D4AF37 0%, #B8860B 100%);
+    --gradient-organic: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%);
+}
+
+/* Premium Offers Section */
+.offer-card {
+    transition: all 0.4s ease;
+    border: 1px solid rgba(139, 69, 19, 0.1);
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.offer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(139, 69, 19, 0.15);
+    border-color: rgba(139, 69, 19, 0.3);
+}
+
+.offer-image {
+    height: 250px;
+    overflow: hidden;
+}
+
+.offer-main-img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.offer-card:hover .offer-main-img {
+    transform: scale(1.1);
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.1), rgba(0,0,0,0));
+    pointer-events: none;
+}
+
+.offer-overlay {
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    background: rgba(44, 62, 44, 0.9);
+}
+
+.offer-card:hover .offer-overlay {
+    opacity: 1;
+}
+
+/* Badge Styles */
+.bg-gradient-premium {
+    background: var(--gradient-premium) !important;
+    color: white !important;
+}
+
+.bg-gradient-luxury {
+    background: var(--gradient-luxury) !important;
+    color: white !important;
+}
+
+.bg-gradient-special {
+    background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%) !important;
+    color: white !important;
+}
+
+/* Button Styles */
+.btn-premium {
+    background: var(--gradient-premium);
+    color: white;
+    border: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(139, 69, 19, 0.3);
+    color: white;
+}
+
+.btn-outline-premium {
+    border: 2px solid var(--premium-brown);
+    color: var(--premium-brown);
+    background: transparent;
+    transition: all 0.3s ease;
+}
+
+.btn-outline-premium:hover {
+    background: var(--gradient-premium);
+    color: white;
+    border-color: transparent;
+}
+
+/* Text Colors */
+.text-premium {
+    color: var(--premium-brown) !important;
+}
+
+.text-luxury {
+    color: var(--luxury-gold) !important;
+}
+
+.text-special {
+    color: #e74c3c !important;
+}
+
+/* Premium Products Carousel */
+.premium-carousel {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: calc((100% / 3) - 16px);
+    gap: 24px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    padding: 20px 0;
+}
+
+.premium-carousel::-webkit-scrollbar {
+    display: none;
+}
+
+.carousel-item {
+    scroll-snap-align: start;
+}
+
+.premium-product-card {
+    border: 1px solid rgba(139, 69, 19, 0.1);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+}
+
+.premium-product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(139, 69, 19, 0.15);
+}
+
+.product-image-container {
+    height: 200px;
+    overflow: hidden;
+}
+
+.product-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.premium-product-card:hover .product-image {
+    transform: scale(1.08);
+}
+
+.product-overlay {
+    opacity: 0;
+    background: rgba(44, 62, 44, 0.9);
+    transition: opacity 0.4s ease;
+}
+
+.premium-product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+/* Badge Colors */
+.bg-premium {
+    background: var(--gradient-premium) !important;
+    color: white !important;
+}
+
+.bg-luxury {
+    background: var(--gradient-luxury) !important;
+    color: white !important;
+}
+
+.bg-organic {
+    background: var(--gradient-organic) !important;
+    color: white !important;
+}
+
+/* Carousel Navigation */
+.carousel-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: white;
+    border: 2px solid var(--premium-brown);
+    color: var(--premium-brown);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-btn:hover {
+    background: var(--gradient-premium);
+    color: white;
+    transform: scale(1.1);
+}
+
+.carousel-btn-prev {
+    left: -25px;
+}
+
+.carousel-btn-next {
+    right: -25px;
+}
+
+/* Carousel Dots */
+.carousel-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ddd;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.carousel-dot.active {
+    background: var(--premium-brown);
+    transform: scale(1.3);
+}
+
+.carousel-dot:hover {
+    background: var(--premium-brown);
+}
+
+/* Responsive Design */
+@media (max-width: 1200px) {
+    .premium-carousel {
+        grid-auto-columns: calc((100% / 2) - 12px);
+    }
+}
+
+@media (max-width: 768px) {
+    .premium-carousel {
+        grid-auto-columns: 100%;
+    }
+    
+    .offer-image {
+        height: 200px;
+    }
+    
+    .carousel-btn {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .carousel-btn-prev {
+        left: -20px;
+    }
+    
+    .carousel-btn-next {
+        right: -20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .offer-card, .premium-product-card {
+        margin-bottom: 1.5rem;
+    }
+}
+    
+    /* Logo Section */
+    .footer-logo {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+    
+    .footer-logo-icon {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-shadow: 0 4px 15px rgba(210, 105, 30, 0.4);
+    }
+    
+    .footer-logo-text h2 {
+        margin: 0;
+        font-size: 1.5rem;
+        background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        font-weight: 700;
+    }
+    
+    .footer-logo-text p {
+        margin: 0;
+        font-size: 0.8rem;
+        color: rgba(255, 255, 255, 0.6);
+    }
+    
+    /* Section Titles */
+    .footer-section-title {
+        color: #FFD700;
+        font-size: 1.2rem;
+        font-weight: 600;
+        margin-bottom: 1.5rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid rgba(255, 215, 0, 0.3);
+        display: inline-block;
+    }
+    
+    /* Back to Top Button */
+    .back-to-top {
+        position: fixed;
+        bottom: 30px;
+        right: 30px;
+        z-index: 1000;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+        border: 2px solid #8B4513;
+        color: #8B4513;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-decoration: none;
+        box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+        transition: all 0.3s ease;
+        opacity: 0;
+        visibility: hidden;
+    }
+    
+    .back-to-top:hover {
+        transform: translateY(-3px);
+        box-shadow: 0 6px 20px rgba(255, 193, 7, 0.5);
+    }
+    
+    .back-to-top.show {
+        opacity: 1;
+        visibility: visible;
+    }
+    
+    /* Heartbeat animation */
+    @keyframes heartbeat {
+        0% { transform: scale(1); }
+        5% { transform: scale(1.1); }
+        10% { transform: scale(1); }
+        15% { transform: scale(1.1); }
+        20% { transform: scale(1); }
+        100% { transform: scale(1); }
+    }
+    
+    .heart {
+        animation: heartbeat 1.5s infinite;
+        display: inline-block;
+    }
+     /* Premium Card Styles */
+    .premium-card {
+        background: linear-gradient(145deg, #ffffff 0%, #f9f5f0 100%);
+        border: 1px solid rgba(210, 105, 30, 0.1) !important;
+        border-radius: 20px !important;
+        overflow: hidden;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        box-shadow: 0 10px 25px rgba(139, 69, 19, 0.08);
+    }
+    
+    .premium-card:hover {
+        transform: translateY(-15px) scale(1.02);
+        box-shadow: 0 20px 40px rgba(139, 69, 19, 0.15);
+        border-color: rgba(210, 105, 30, 0.3) !important;
+    }
+    
+    /* Product Image Container */
+    .product-image-container {
+        position: relative;
+        height: 250px;
+        overflow: hidden;
+    }
+    
+    .product-image {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+    }
+    
+    .premium-card:hover .product-image {
+        transform: scale(1.1);
+    }
+    
+    .product-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: linear-gradient(to bottom, rgba(93, 64, 55, 0.1), rgba(139, 69, 19, 0.2));
+        z-index: 1;
+    }
+    
+    .product-category {
+        position: absolute;
+        top: 20px;
+        left: 20px;
+        background: rgba(255, 255, 255, 0.9);
+        color: #5d4037;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        z-index: 2;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    
+    /* Product Badges */
+    .product-badge {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        z-index: 2;
+        padding: 6px 15px;
+        border-radius: 20px;
+        font-size: 0.75rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+    
+    .product-badge span {
+        background: linear-gradient(135deg, #ffd54f 0%, #ffb300 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .product-badge.premium span {
+        background: linear-gradient(135deg, #d4af37 0%, #b8860b 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .product-badge.popular span {
+        background: linear-gradient(135deg, #ff6b6b 0%, #ee5a24 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .product-badge.new span {
+        background: linear-gradient(135deg, #48cae4 0%, #0096c7 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    /* Card Content */
+    .product-title {
+        color: #3e2723;
+        font-weight: 700;
+        font-size: 1.3rem;
+        margin-bottom: 0.75rem;
+        font-family: 'Raleway', sans-serif;
+    }
+    
+    .product-description {
+        color: #5d4037;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin-bottom: 1rem;
+        opacity: 0.9;
+    }
+    
+    /* Rating */
+    .product-rating {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+    }
+    
+    .product-rating i {
+        color: #ffb300;
+        font-size: 0.9rem;
+    }
+    
+    .rating-text {
+        color: #8d6e63;
+        font-size: 0.8rem;
+        margin-left: 8px;
+    }
+    
+    /* Price */
+    .product-price {
+        background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 800;
+        font-size: 1.8rem;
+    }
+    
+    .price-unit {
+        color: #8d6e63;
+        font-size: 0.85rem;
+    }
+    
+    .product-weight {
+        color: #8d6e63;
+        font-size: 0.85rem;
+        display: flex;
+        align-items: center;
+    }
+    
+    /* Premium Button */
+    .btn-premium {
+        background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 12px;
+        font-weight: 600;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+    
+    .btn-premium:hover {
+        background: linear-gradient(135deg, #a0522d 0%, #d2691e 100%);
+        transform: translateY(-2px);
+        box-shadow: 0 8px 20px rgba(139, 69, 19, 0.3);
+        color: white;
+    }
+    
+    /* Section Subtitle */
+    .section-subtitle {
+        background: linear-gradient(135deg, #5d4037 0%, #8b4513 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-weight: 700;
+        font-size: 1.8rem;
+    }
+    
+    /* Mini Product Cards */
+    .mini-product-card {
+        background: linear-gradient(145deg, #ffffff 0%, #f9f5f0 100%);
+        border: 1px solid rgba(210, 105, 30, 0.1);
+        border-radius: 15px;
+        padding: 15px;
+        transition: all 0.3s ease;
+        height: 100%;
+    }
+    /* Custom Colors */
+.bg-premium {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%) !important;
+    color: white !important;
+}
+
+.bg-luxury {
+    background: linear-gradient(135deg, #D4AF37 0%, #F4D03F 100%) !important;
+    color: #2c3e2c !important;
+}
+
+.bg-organic {
+    background: linear-gradient(135deg, #27ae60 0%, #2ecc71 100%) !important;
+    color: white !important;
+}
+
+.text-premium {
+    color: #8B4513 !important;
+}
+
+/* Premium Product Card */
+.premium-product-card {
+    background: white;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease;
+    border: 1px solid rgba(139, 69, 19, 0.1) !important;
+}
+
+.premium-product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(139, 69, 19, 0.15);
+}
+
+/* Product Overlay */
+.product-overlay {
+    background: rgba(44, 62, 44, 0.85);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.premium-product-card:hover .product-overlay {
+    opacity: 1;
+}
+
+/* Buttons */
+.btn-premium {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-premium:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(139, 69, 19, 0.3);
+    color: white;
+}
+
+.btn-premium-sm {
+    background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%);
+    color: white;
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-premium-sm:hover {
+    background: linear-gradient(135deg, #A0522D 0%, #8B4513 100%);
+    color: white;
+}
+
+/* Custom Carousel Controls */
+.carousel-control-prev,
+.carousel-control-next {
+    width: 50px;
+    height: 50px;
+    background: rgba(139, 69, 19, 0.9);
+    border-radius: 50%;
+    top: 50%;
+    transform: translateY(-50%);
+    opacity: 0.8;
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+    background: #8B4513;
+    opacity: 1;
+}
+
+.carousel-control-prev {
+    left: -25px;
+}
+
+.carousel-control-next {
+    right: -25px;
+}
+
+/* Custom Indicators */
+.custom-indicators {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 2;
+    display: flex;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.custom-indicators button {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: #ddd;
+    border: none;
+    margin: 0 5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.custom-indicators button.active {
+    background-color: #8B4513;
+    transform: scale(1.3);
+}
+
+.custom-indicators button:hover {
+    background-color: #A0522D;
+}
+
+/* Product Title */
+.product-title {
+    font-size: 1.1rem;
+    line-height: 1.3;
+}
+
+/* Rating Stars */
+.rating-stars .fa-star {
+    font-size: 0.9rem;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    .col-md-3 {
+        width: 50%;
+    }
+}
+
+@media (max-width: 768px) {
+    .col-md-3 {
+        width: 50%;
+    }
+    
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 40px;
+        height: 40px;
+    }
+    
+    .carousel-control-prev {
+        left: -20px;
+    }
+    
+    .carousel-control-next {
+        right: -20px;
+    }
+}
+
+@media (max-width: 576px) {
+    .col-md-3 {
+        width: 100%;
+    }
+    
+    .section-title {
+        font-size: 1.8rem;
+    }
+    
+    .premium-product-card .p-4 {
+        padding: 1rem !important;
+    }
+    
+    .product-title {
+        font-size: 1rem;
+    }
+}
+
+/* Hide default carousel indicators */
+.carousel-indicators {
+    display: none !important;
+}
+    
+    .mini-product-card:hover {
+        transform: translateY(-8px);
+        box-shadow: 0 10px 25px rgba(139, 69, 19, 0.1);
+        border-color: rgba(210, 105, 30, 0.3);
+    }
+    
+    .mini-product-image {
+        height: 120px;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-bottom: 15px;
+    }
+    
+    .mini-product-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    
+    .mini-category {
+        display: inline-block;
+        background: rgba(139, 69, 19, 0.1);
+        color: #8b4513;
+        padding: 4px 10px;
+        border-radius: 15px;
+        font-size: 0.75rem;
+        font-weight: 600;
+        margin-bottom: 8px;
+    }
+    
+    .mini-description {
+        color: #5d4037;
+        font-size: 0.85rem;
+        margin-bottom: 15px;
+        line-height: 1.4;
+    }
+    
+    .mini-price {
+        color: #8b4513;
+        font-weight: 700;
+        font-size: 1.2rem;
+    }
+    
+    .btn-mini {
+        background: linear-gradient(135deg, #8b4513 0%, #d2691e 100%);
+        color: white;
+        border: none;
+        width: 36px;
+        height: 36px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+    
+    .btn-mini:hover {
+        transform: rotate(90deg) scale(1.1);
+        box-shadow: 0 4px 10px rgba(139, 69, 19, 0.3);
+    }
+    
+    /* Responsive Design */
+    @media (max-width: 1200px) {
+        .product-image-container {
+            height: 220px;
+        }
+    }
+    
+    @media (max-width: 992px) {
+        .product-image-container {
+            height: 200px;
+        }
+        
+        .product-title {
+            font-size: 1.2rem;
+        }
+        
+        .product-price {
+            font-size: 1.6rem;
+        }
+    }
+    
+    @media (max-width: 768px) {
+        .product-image-container {
+            height: 180px;
+        }
+        
+        .premium-card .card-body {
+            padding: 1.25rem !important;
+        }
+        
+        .mini-product-image {
+            height: 100px;
+        }
+    }
+    
+    @media (max-width: 576px) {
+        .product-image-container {
+            height: 160px;
+        }
+        
+        .premium-card {
+            margin-bottom: 20px;
+        }
+        
+        .mini-product-card {
+            margin-bottom: 15px;
+        }
+    }
+    
+/* For extra small screens */
+@media (max-width: 576px) {
+    .navbar-brand {
+        flex-direction: column;
+        align-items: flex-start !important;
+    }
+    
+    .navbar-brand h1 {
+        font-size: 1.5rem !important;
+        margin-top: 5px;
+    }
+    
+    .navbar-toggler {
+        padding: 6px 10px !important;
+    }
+}
+
+.dropdown-item {
+    font-weight: 500;
+    color: #5d4037;
+}
+
+.dropdown-item:hover {
+    background: linear-gradient(135deg, #ffd54f, #ffb300);
+    color: #2c1810;
+}
+</style>
+</head>
+
+<body class="wrapper">
+    <!-- Spinner Start -->
+    <div id="spinner" class="show w-100 vh-100 bg-white position-fixed translate-middle top-50 start-50  d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" role="status"></div>
+    </div>
+    <!-- Spinner End -->
+    <!-- Navbar start -->
+    <div class="container-fluid fixed-top" style="background: #F5F5DB; border-bottom: 1px solid ;">
+        <!-- Main Navbar -->
+        <div class="container-fluid main-navbar" style="background:>
+            <div class="container px-0">
+                <nav class="navbar navbar-expand-xl navbar-light py-0">
+                    <!-- Logo/Brand - KEEPING YOUR EXISTING LOGO -->
+                    <!-- Logo/Brand - ENLARGED LOGO -->
+<a href="index.html" class="navbar-brand py-3">
+    <div class="d-flex align-items-center">
+        <div class="logo-icon me-3" style="
+            width: 70px; /* Increased from 45px */
+            height: 70px; /* Increased from 45px */
+            background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 6px 15px rgba(139, 69, 19, 0.3); /* Enhanced shadow */
+        ">
+            <i class="fas fa-seedling text-white fa-2x"></i> <!-- Increased from fa-lg to fa-2x -->
+        </div>
+        <div>
+            <h1 class="mb-0" style="
+                font-family: 'Raleway', sans-serif;
+                font-weight: 800;
+                font-size: 2.5rem; /* Increased from 1.8rem */
+                background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #A0522D 100%);
+                -webkit-background-clip: text;
+                -webkit-text-fill-color: transparent;
+                background-clip: text;
+                text-shadow: 3px 3px 6px rgba(0, 0, 0, 0.15); /* Enhanced shadow */
+                letter-spacing: 0.8px; /* Slightly increased */
+            ">
+               Maru Dry Fruits 
+            </h1>
+            <small class="text-muted" style="font-size: 0.85rem; letter-spacing: 2px;"> <!-- Increased from 0.75rem -->
+                <i class="fas fa-star text-warning me-1"></i> PREMIUM QUALITY SINCE 1995
+            </small>
+        </div>
+    </div>
+</a>
+
+                    <!-- Mobile Toggle Button - Fixed -->
+            <button class="navbar-toggler border-0 py-2 px-3" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+                style="background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%); border-radius: 8px;">
+                <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+            </button>
+
+                    <!-- Navbar Menu - SIMPLIFIED STYLE -->
+                    <div class="collapse navbar-collapse" id="navbarCollapse">
+                        <div class="navbar-nav mx-auto" style="font-family: 'Raleway', sans-serif;">
+                            <a href="index.html" class="nav-item nav-link position-relative mx-2 py-3 active" 
+                               style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                                Home
+                            </a>
+                            
+                            <a href="shop.html" class="nav-item nav-link position-relative mx-2 py-3" 
+                               style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                                Shop
+                            </a>
+                            
+                            <a href="About Us.html" class="nav-item nav-link position-relative mx-2 py-3" 
+                               style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                            About Us
+                            </a>
+                             <a href="Products.html" class="nav-item nav-link position-relative mx-2 py-3" 
+                               style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                                Products
+                            </a>
+                            
+                            
+                            <div class="nav-item dropdown position-relative mx-2">
+                                <a href="#" class="nav-link dropdown-toggle py-3" data-bs-toggle="dropdown"
+                                   style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                                    More
+                                </a>
+                                <div class="dropdown-menu m-0 p-0 border-0 shadow-lg" style="
+                                    min-width: 220px;
+                                    border-radius: 8px;
+                                    overflow: hidden;
+                                    background: white;
+                                    border: 1px solid #e0e0e0;
+                                ">
+                                    <a href="cart.html" class="dropdown-item py-3 px-4 border-bottom" style="color: #8B4513;">
+                                        <i class="fas fa-shopping-cart me-2" style="color: #8B4513;"></i>
+                                        Cart
+                                    </a>
+                                    <a href="Checkoutpage.html" class="dropdown-item py-3 px-4 border-bottom" style="color: #8B4513;">
+                                        <i class="fas fa-shopping-cart me-2" style="color: #8B4513;"></i>
+                                        Checkout 
+                                    </a>
+                                   
+                                    <a href="testimonial.html" class="dropdown-item py-3 px-4 border-bottom" style="color: #8B4513;">
+                                        <i class="fas fa-comments me-2" style="color: #8B4513;"></i>
+                                        Testimonials
+                                    </a>
+                                    <a href="Specialoffer.html" class="dropdown-item py-3 px-4" style="color: #8B4513;">
+                                        <i class="fas fa-tag me-2" style="color: #8B4513;"></i>
+                                        Special Offers
+                                    </a>
+                                </div>
+                            </div>
+                            
+                            <a href="contact.html" class="nav-item nav-link position-relative mx-2 py-3" 
+                               style="color: #8B4513; font-weight: 600; font-size: 1rem;">
+                                Contact
+                            </a>
+                        </div>
+
+                        <!-- Right Side Icons - SIMPLIFIED -->
+                        <div class="d-flex align-items-center ms-xl-3">
+                            <!-- Search Button -->
+                            <button class="btn-search btn border-0 btn-md-square me-3" 
+                                    data-bs-toggle="modal" 
+                                    data-bs-target="#searchModal"
+                                    style="
+                                        background: transparent;
+                                        color: #8B4513;
+                                        font-size: 1.2rem;
+                                    ">
+                                <i class="fas fa-search"></i>
+                            </button>
+
+                            <!-- Cart with Badge -->
+                            <a href="cart.html" class="position-relative me-3" style="text-decoration: none; color: #8B4513;">
+                                <i class="fa fa-shopping-bag fa-lg"></i>
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill" 
+                                      style="
+                                        background: #8B4513;
+                                        color: white;
+                                        font-weight: 500;
+                                        font-size: 0.65rem;
+                                        min-width: 18px;
+                                        height: 18px;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;
+                                      ">
+                                    3
+                                </span>
+                            </a>
+
+                            <!-- User Account -->
+                           <a href="login-form.html" class="my-auto ms-2 position-relative" 
+   style="text-decoration: none; color: #8B4513;"
+   data-bs-toggle="tooltip" 
+   data-bs-placement="bottom" 
+   title="Login to your account">
+    <i class="fas fa-user fa-lg"></i>
+  
+</a>
+                        </div>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </div>
+    <!-- Navbar End -->
+
+   
+   
+
+    <!-- Modal Search Start -->
+    <div class="modal fade" id="searchModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-fullscreen">
+            <div class="modal-content rounded-0">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="exampleModalLabel">Search by keyword</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body d-flex align-items-center">
+                    <div class="input-group w-75 mx-auto d-flex">
+                        <input type="search" class="form-control p-3" placeholder="keywords" aria-describedby="search-icon-1">
+                        <span id="search-icon-1" class="input-group-text p-3"><i class="fa fa-search"></i></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Modal Search End -->
+
+    <!-- MAIN CONTENT START -->
+    <div class="main-content">
+        <!-- Hero Start -->
+        <div class="container-fluid py-5 mb-5 hero-header" style="background: linear-gradient(rgba(44, 19, 2, 0.1), rgba(53, 23, 2, 0.1)), url('img/dry-fruits-bg.jpg') no-repeat center center; background-size: cover;">
+            <div class="container py-5">
+                <div class="row g-5 align-items-center">
+                    <div class="col-md-12 col-lg-6">
+                        <h4 class="mb-3 text-warning" style="font-weight: 600;">
+                            <i class="fas fa-star me-2"></i>100% Premium Quality
+                        </h4>
+                        <h1 class="mb-4 display-3 text-dark fw-bold">
+                            Nature's Finest <span class="text-warning">Dry Fruits</span>
+                        </h1>
+                        <p class="lead mb-4 text-dark" style="background-color: #FFA500;">
+                            Experience the rich taste of Pakistan's finest dry fruits. 
+                            Premium quality, directly from farms to your home.
+                        </p>
+                        <div class="position-relative mx-auto">
+                            <input class="form-control border-2 border-warning w-75 py-3 px-4 rounded-pill" 
+                                   type="text" 
+                                   placeholder="Search dry fruits..."
+                                   style="background: rgba(255, 255, 255, 0.9);">
+                            <button type="submit" 
+                                    class="btn btn-warning border-2 border-warning py-3 px-4 position-absolute rounded-pill text-white fw-bold h-100" 
+                                    style="top: 0; right: 25%;">
+                                <i class="fas fa-search me-2"></i>Search
+                            </button>
+                        </div>
+                    </div>
+                    <div class="col-md-12 col-lg-6">
+                        <!-- Main Carousel -->
+                        <div id="mainCarousel" class="carousel slide carousel-fade shadow-lg rounded-3" data-bs-ride="carousel">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="0" class="active"></button>
+                                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="1"></button>
+                                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="2"></button>
+                                <button type="button" data-bs-target="#mainCarousel" data-bs-slide-to="3"></button>
+                            </div>
+                            <div class="carousel-inner rounded-3" style="height: 400px;">
+                                <div class="carousel-item active">
+                                    <img src="img/MIXEDdry fruit.jpg" class="d-block w-100 h-100" alt="Mixed Dry Fruits" style="object-fit: cover;">
+                                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                                        <h3 class="text-warning">Premium Collection</h3>
+                                        <p class="text-white">Finest quality mixed dry fruits from Pakistan</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/almonds2.jpg" class="d-block w-100 h-100" alt="Almonds" style="object-fit: cover;">
+                                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                                        <h3 class="text-warning">California Almonds</h3>
+                                        <p class="text-white">Rich in Vitamin E & Healthy Fats</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/cashew2.jpg" class="d-block w-100 h-100" alt="Cashews" style="object-fit: cover;">
+                                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                                        <h3 class="text-warning">Premium Cashews</h3>
+                                        <p class="text-white">Fresh, crunchy and full of flavor</p>
+                                    </div>
+                                </div>
+                                <div class="carousel-item">
+                                    <img src="img/pistahio2.jpg" class="d-block w-100 h-100" alt="Pistachios" style="object-fit: cover;">
+                                    <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 p-4 rounded">
+                                        <h3 class="text-warning">Fresh Pistachios</h3>
+                                        <p class="text-white">Rich in antioxidants and nutrients</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+                                <span class="carousel-control-next-icon bg-dark rounded-circle p-3" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Hero End -->
+
+<!-- Premium Products Carousel - Bootstrap Carousel -->
+<section class="premium-products py-5" style="background: linear-gradient(135deg, #ffffff 0%, #f0f7f0 100%);">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-5 fw-bold mb-3" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                Premium Dry Fruit Collection
+            </h2>
+            <p class="lead text-muted mx-auto" style="max-width: 700px;">
+                Hand-selected premium dry fruits. Each product is carefully sourced, graded, and packaged for excellence.
+            </p>
+        </div>
+
+        <!-- Bootstrap Carousel -->
+        <div id="productCarousel" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <!-- Slide 1 - Group of 4 Products -->
+                <div class="carousel-item active">
+                    <div class="row g-4">
+                        <!-- Product 1 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/almonds2.jpg" class="img-fluid w-100 h-100" alt="California Almonds" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-premium px-3 py-2">Premium</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        California Almonds
+                                    </h5>
+                                    <p class="text-muted small mb-3">Nonpareil variety. Extra large, naturally sweet almonds.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star-half-alt text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(42 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨2,800</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 2 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/pinenuta1.jpg" class="img-fluid w-100 h-100" alt="Pine Nuts" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-luxury px-3 py-2">Luxury</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Italian Pine Nuts
+                                    </h5>
+                                    <p class="text-muted small mb-3">Stone pine variety. Delicate flavor, perfect for pesto.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(38 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨7,000</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 3 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/rainsa1.jpg" class="img-fluid w-100 h-100" alt="Black Raisins" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-organic px-3 py-2">Organic</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Black Raisins
+                                    </h5>
+                                    <p class="text-muted small mb-3">Seedless, sun-dried. Natural sweetness, no added sugar.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star-half-alt text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(31 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨1,200</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 4 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/datesa1.jpg" class="img-fluid w-100 h-100" alt="Medjool Dates" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-premium px-3 py-2">Premium</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Medjool Dates
+                                    </h5>
+                                    <p class="text-muted small mb-3">The King of Dates. Large, soft, and exceptionally sweet.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(56 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨2,800</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 - Next 4 Products -->
+                <div class="carousel-item">
+                    <div class="row g-4">
+                        <!-- Product 5 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/figda1jpg.jpg" class="img-fluid w-100 h-100" alt="Dried Figs" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-organic px-3 py-2">Organic</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Dried Figs
+                                    </h5>
+                                    <p class="text-muted small mb-3">Turkish figs. Soft, sweet, and packed with fiber.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(29 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨6,500</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 6 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/drycoconuta1jpg.jpg" class="img-fluid w-100 h-100" alt="Dry Coconut" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-organic px-3 py-2">Organic</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Dry Coconut
+                                    </h5>
+                                    <p class="text-muted small mb-3">Premium dried coconut slices. Natural and unsweetened.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star-half-alt text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(25 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨1,600</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 7 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/lotasneeda1.jpg" class="img-fluid w-100 h-100" alt="Lotus Seeds" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-premium px-3 py-2">Premium</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Lotus Seeds
+                                    </h5>
+                                    <p class="text-muted small mb-3">Traditional delicacy. Light and crunchy snack.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star-half-alt text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(18 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨6,000</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Product 8 -->
+                        <div class="col-md-3">
+                            <div class="premium-product-card rounded-4 overflow-hidden border-0 h-100">
+                                <div class="position-relative" style="height: 200px; overflow: hidden;">
+                                    <img src="img/pashinoa1,jpg.jpg" class="img-fluid w-100 h-100" alt="Pistachio" style="object-fit: cover;">
+                                    <div class="position-absolute top-0 end-0 m-3">
+                                        <span class="badge bg-luxury px-3 py-2">Luxury</span>
+                                    </div>
+                                    <div class="product-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                                        <button class="btn btn-premium rounded-pill px-3 py-2">
+                                            <i class="fas fa-eye me-1"></i>Quick View
+                                        </button>
+                                    </div>
+                                </div>
+                                <div class="p-4" style="background: linear-gradient(to bottom, #ffffff, #f9f6f1);">
+                                    <h5 class="product-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                                        Premium Pistachio
+                                    </h5>
+                                    <p class="text-muted small mb-3">Kerman variety. Naturally split, large kernels.</p>
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="rating-stars me-2">
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                            <i class="fas fa-star text-warning small"></i>
+                                        </div>
+                                        <small class="text-muted">(47 reviews)</small>
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center">
+                                        <div>
+                                            <h6 class="text-premium fw-bold mb-0">₨3,500</h6>
+                                            <small class="text-muted">per kg</small>
+                                        </div>
+                                        <button class="btn btn-premium-sm rounded-pill px-3 py-2">
+                                            <i class="fas fa-shopping-bag me-1"></i>Add
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Carousel Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#productCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#productCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+        <!-- Carousel Indicators -->
+        <div class="text-center mt-4">
+            <div class="carousel-indicators custom-indicators">
+                <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#productCarousel" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <!-- Featurs Section Start -->
+        <div class="container-fluid featurs py-5" style="background: linear-gradient(135deg, #1a0f0a 0%, #2c1810 50%, #1a0f0a 100%);">
+            <div class="container py-5">
+                <div class="row g-4">
+                    <!-- Feature 1 - Free Shipping -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="featurs-item text-center rounded p-4 position-relative" 
+                             style="background: linear-gradient(145deg, rgba(139, 69, 19, 0.1), rgba(160, 82, 45, 0.15));
+                                    border: 1px solid rgba(210, 105, 30, 0.3);
+                                    backdrop-filter: blur(10px);
+                                    transition: all 0.4s ease;
+                                    overflow: hidden;">
+                            <!-- Neon glow effect -->
+                            <div class="position-absolute top-0 start-0 w-100 h-100"
+                                 style="background: radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.1), transparent 70%);
+                                        opacity: 0;
+                                        transition: opacity 0.4s ease;">
+                            </div>
+                            
+                            <!-- Icon with gradient and glow -->
+                            <div class="featurs-icon btn-square rounded-circle mb-4 mx-auto position-relative"
+                                 style="width: 80px; height: 80px;
+                                        background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+                                        box-shadow: 0 0 20px rgba(210, 105, 30, 0.5),
+                                                    inset 0 2px 5px rgba(255, 255, 255, 0.2);
+                                        transition: all 0.4s ease;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;">
+                                <i class="fas fa-shipping-fast fa-2x text-white" 
+                                   style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));"></i>
+                            </div>
+                            
+                            <div class="featurs-content text-center position-relative">
+                                <h5 class="mb-3" style="color: #FFD700; 
+                                       text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+                                       font-weight: 700;">Free Shipping</h5>
+                                <p class="mb-0" style="color: rgba(255, 255, 255, 0.8);">Free on order over ₨ 27,800</p>
+                            </div>
+                            
+                            <!-- Hover border effect -->
+                            <div class="position-absolute top-0 start-0 w-100 h-100 rounded"
+                                 style="border: 2px solid transparent;
+                                        transition: all 0.4s ease;
+                                        pointer-events: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 2 - Security Payment -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="featurs-item text-center rounded p-4 position-relative"
+                             style="background: linear-gradient(145deg, rgba(139, 69, 19, 0.1), rgba(160, 82, 45, 0.15));
+                                    border: 1px solid rgba(210, 105, 30, 0.3);
+                                    backdrop-filter: blur(10px);
+                                    transition: all 0.4s ease;
+                                    overflow: hidden;">
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100"
+                                 style="background: radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.1), transparent 70%);
+                                        opacity: 0;
+                                        transition: opacity 0.4s ease;">
+                            </div>
+                            
+                            <div class="featurs-icon btn-square rounded-circle mb-4 mx-auto position-relative"
+                                 style="width: 80px; height: 80px;
+                                        background: linear-gradient(135deg, #A0522D 0%, #CD853F 100%);
+                                        box-shadow: 0 0 20px rgba(205, 133, 63, 0.5),
+                                                    inset 0 2px 5px rgba(255, 255, 255, 0.2);
+                                        transition: all 0.4s ease;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;">
+                                <i class="fas fa-shield-alt fa-2x text-white"
+                                   style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));"></i>
+                            </div>
+                            
+                            <div class="featurs-content text-center position-relative">
+                                <h5 class="mb-3" style="color: #FFD700;
+                                       text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+                                       font-weight: 700;">Secure Payment</h5>
+                                <p class="mb-0" style="color: rgba(255, 255, 255, 0.8);">100% secure & encrypted</p>
+                            </div>
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100 rounded"
+                                 style="border: 2px solid transparent;
+                                        transition: all 0.4s ease;
+                                        pointer-events: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 3 - Easy Returns -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="featurs-item text-center rounded p-4 position-relative"
+                             style="background: linear-gradient(145deg, rgba(139, 69, 19, 0.1), rgba(160, 82, 45, 0.15));
+                                    border: 1px solid rgba(210, 105, 30, 0.3);
+                                    backdrop-filter: blur(10px);
+                                    transition: all 0.4s ease;
+                                    overflow: hidden;">
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100"
+                                 style="background: radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.1), transparent 70%);
+                                        opacity: 0;
+                                        transition: opacity 0.4s ease;">
+                            </div>
+                            
+                            <div class="featurs-icon btn-square rounded-circle mb-4 mx-auto position-relative"
+                                 style="width: 80px; height: 80px;
+                                        background: linear-gradient(135deg, #8B4513 0%, #D2691E 100%);
+                                        box-shadow: 0 0 20px rgba(210, 105, 30, 0.5),
+                                                    inset 0 2px 5px rgba(255, 255, 255, 0.2);
+                                        transition: all 0.4s ease;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;">
+                                <i class="fas fa-exchange-alt fa-2x text-white"
+                                   style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));"></i>
+                            </div>
+                            
+                            <div class="featurs-content text-center position-relative">
+                                <h5 class="mb-3" style="color: #FFD700;
+                                       text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+                                       font-weight: 700;">Easy Returns</h5>
+                                <p class="mb-0" style="color: rgba(255, 255, 255, 0.8);">30 day return policy</p>
+                            </div>
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100 rounded"
+                                 style="border: 2px solid transparent;
+                                        transition: all 0.4s ease;
+                                        pointer-events: none;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Feature 4 - 24/7 Support -->
+                    <div class="col-md-6 col-lg-3">
+                        <div class="featurs-item text-center rounded p-4 position-relative"
+                             style="background: linear-gradient(145deg, rgba(139, 69, 19, 0.1), rgba(160, 82, 45, 0.15));
+                                    border: 1px solid rgba(210, 105, 30, 0.3);
+                                    backdrop-filter: blur(10px);
+                                    transition: all 0.4s ease;
+                                    overflow: hidden;">
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100"
+                                 style="background: radial-gradient(circle at 50% 0%, rgba(255, 215, 0, 0.1), transparent 70%);
+                                        opacity: 0;
+                                        transition: opacity 0.4s ease;">
+                            </div>
+                            
+                            <div class="featurs-icon btn-square rounded-circle mb-4 mx-auto position-relative"
+                                 style="width: 80px; height: 80px;
+                                        background: linear-gradient(135deg, #A0522D 0%, #CD853F 100%);
+                                        box-shadow: 0 0 20px rgba(205, 133, 63, 0.5),
+                                                    inset 0 2px 5px rgba(255, 255, 255, 0.2);
+                                        transition: all 0.4s ease;
+                                        display: flex;
+                                        align-items: center;
+                                        justify-content: center;">
+                                <i class="fas fa-headset fa-2x text-white"
+                                   style="filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));"></i>
+                            </div>
+                            
+                            <div class="featurs-content text-center position-relative">
+                                <h5 class="mb-3" style="color: #FFD700;
+                                       text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+                                       font-weight: 700;">24/7 Support</h5>
+                                <p class="mb-0" style="color: rgba(255, 255, 255, 0.8);">Always ready to help</p>
+                            </div>
+                            
+                            <div class="position-absolute top-0 start-0 w-100 h-100 rounded"
+                                 style="border: 2px solid transparent;
+                                        transition: all 0.4s ease;
+                                        pointer-events: none;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Featurs Section End -->
+
+        <!-- Fruits Shop Start-->
+   <!-- Premium Maru Dry Fruits Products Section -->
+<div class="container-fluid py-5" style="background: linear-gradient(135deg, #f5f0e8 0%, #faf6f0 100%);">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <div class="position-relative d-inline-block">
+                <h1 class="display-4 mb-3" style="
+                    font-family: 'Raleway', sans-serif; 
+                    font-weight: 800;
+                    background: linear-gradient(135deg, #5d4037 0%, #8b4513 50%, #a0522d 100%);
+                    -webkit-background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                    background-clip: text;
+                    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+                ">
+                    Maru Dry Fruit
+                </h1>
+                <div class="position-absolute bottom-0 start-50 translate-middle-x" 
+                     style="width: 100px; height: 4px; background: linear-gradient(90deg, #8b4513, #d2691e); border-radius: 2px;"></div>
+            </div>
+            <p class="lead mt-4" style="color: #5d4037; max-width: 800px; margin: 0 auto;">
+                Premium quality dry fruits sourced from the finest farms. Experience nature's goodness in every bite.
+            </p>
+        </div>
+
+        <!-- Featured Premium Products -->
+        <div class="row g-4">
+            <!-- Almond Card -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card premium-card h-100">
+                    <div class="product-image-container">
+                        <img src="img/almonds2.jpg" class="product-image" alt="California Almonds">
+                        <div class="product-overlay"></div>
+                        <span class="product-category">Almond</span>
+                        <div class="product-badge">
+                            <span>BEST SELLER</span>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="product-title">California Almonds</h5>
+                        <p class="product-description">
+                            Premium quality California almonds, rich in Vitamin E and antioxidants. Perfect for snacking and cooking.
+                        </p>
+                        
+                        <div class="product-rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(128 reviews)</span>
+                        </div>
+                        
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h4 class="product-price mb-0">pkr 2,800</h4>
+                                    <small class="price-unit">per kg</small>
+                                </div>
+                                <div class="product-weight">
+                                    <i class="fas fa-weight-hanging me-1"></i>
+                                    <span>250g • 500g • 1kg</span>
+                                </div>
+                            </div>
+                            <button class="btn-premium w-100">
+                                <i class="fas fa-shopping-cart me-2"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cashew Card -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card premium-card h-100">
+                    <div class="product-image-container">
+                        <img src="img/cashew.jpg" class="product-image" alt="W-240 Cashews">
+                        <div class="product-overlay"></div>
+                        <span class="product-category">Cashew</span>
+                        <div class="product-badge premium">
+                            <span>PREMIUM</span>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="product-title">W-240 Cashews</h5>
+                        <p class="product-description">
+                            Large, whole cashews (W-240 grade), rich in healthy fats and minerals. Perfect for festive occasions.
+                        </p>
+                        
+                        <div class="product-rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-text">(96 reviews)</span>
+                        </div>
+                        
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h4 class="product-price mb-0">pkr 3,200</h4>
+                                    <small class="price-unit">per kg</small>
+                                </div>
+                                <div class="product-weight">
+                                    <i class="fas fa-weight-hanging me-1"></i>
+                                    <span>250g • 500g • 1kg</span>
+                                </div>
+                            </div>
+                            <button class="btn-premium w-100">
+                                <i class="fas fa-shopping-cart me-2"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Peanuts Card -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card premium-card h-100">
+                    <div class="product-image-container">
+                        <img src="img/Peanuts.jpeg" class="product-image" alt="Premium Peanuts">
+                        <div class="product-overlay"></div>
+                        <span class="product-category">Peanut</span>
+                        <div class="product-badge popular">
+                            <span>POPULAR</span>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="product-title">Premium Peanuts</h5>
+                        <p class="product-description">
+                            Fresh, crunchy peanuts packed with protein and healthy fats. Great for snacking and cooking.
+                        </p>
+                        
+                        <div class="product-rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span class="rating-text">(84 reviews)</span>
+                        </div>
+                        
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h4 class="product-price mb-0">pkr 1,600</h4>
+                                    <small class="price-unit">per kg</small>
+                                </div>
+                                <div class="product-weight">
+                                    <i class="fas fa-weight-hanging me-1"></i>
+                                    <span>250g • 500g • 1kg</span>
+                                </div>
+                            </div>
+                            <button class="btn-premium w-100">
+                                <i class="fas fa-shopping-cart me-2"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Walnut Card -->
+            <div class="col-lg-3 col-md-6">
+                <div class="card premium-card h-100">
+                    <div class="product-image-container">
+                        <img src="img/Wallnuthd.jpg" class="product-image" alt="Kashmiri Walnuts">
+                        <div class="product-overlay"></div>
+                        <span class="product-category">Walnut</span>
+                        <div class="product-badge new">
+                            <span>NEW</span>
+                        </div>
+                    </div>
+                    <div class="card-body d-flex flex-column p-4">
+                        <h5 class="product-title">Kashmiri Walnuts</h5>
+                        <p class="product-description">
+                            Fresh Kashmiri walnuts, packed with Omega-3 fatty acids. Great for brain health and baking.
+                        </p>
+                        
+                        <div class="product-rating mb-3">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span class="rating-text">(67 reviews)</span>
+                        </div>
+                        
+                        <div class="mt-auto">
+                            <div class="d-flex justify-content-between align-items-center mb-3">
+                                <div>
+                                    <h4 class="product-price mb-0">pkr 2,000</h4>
+                                    <small class="price-unit">per kg</small>
+                                </div>
+                                <div class="product-weight">
+                                    <i class="fas fa-weight-hanging me-1"></i>
+                                    <span>250g • 500g • 1kg</span>
+                                </div>
+                            </div>
+                            <button class="btn-premium w-100">
+                                <i class="fas fa-shopping-cart me-2"></i>
+                                <span>Add to Cart</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Additional Products Grid -->
+        <div class="row g-4 mt-5">
+            <div class="col-12">
+                <h3 class="section-subtitle mb-4 text-center">More Premium Products</h3>
+            </div>
+            
+            <!-- Chilgoza -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="mini-product-card">
+                    <div class="mini-product-image">
+                        <img src="img/Chilgoza.jpg" alt="Chilgoza">
+                    </div>
+                    <div class="mini-product-content">
+                        <span class="mini-category">Chilgoza</span>
+                        <p class="mini-description">Rich in healthy fats, protein, vitamins, and minerals.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="mini-price mb-0">pkr 8,000</h5>
+                            <button class="btn-mini">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pistachio -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="mini-product-card">
+                    <div class="mini-product-image">
+                        <img src="img/Pistacho.jpg" alt="Pistachio">
+                    </div>
+                    <div class="mini-product-content">
+                        <span class="mini-category">Pistachio</span>
+                        <p class="mini-description">Rich in antioxidants and nutrients, naturally opened.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="mini-price mb-0">pkr 4,000</h5>
+                            <button class="btn-mini">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Raisins -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="mini-product-card">
+                    <div class="mini-product-image">
+                        <img src="img/Raisins.jpg" alt="Raisins">
+                    </div>
+                    <div class="mini-product-content">
+                        <span class="mini-category">Raisins</span>
+                        <p class="mini-description">Perfect for cooking, baking, and brewing.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="mini-price mb-0">pkr 1,200</h5>
+                            <button class="btn-mini">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pine Nut -->
+            <div class="col-lg-3 col-md-4 col-sm-6">
+                <div class="mini-product-card">
+                    <div class="mini-product-image">
+                        <img src="img/pine-nuts-01.jpg" alt="Pine Nut">
+                    </div>
+                    <div class="mini-product-content">
+                        <span class="mini-category">Pine Nut</span>
+                        <p class="mini-description">Rich in healthy fats, protein, vitamins, and minerals.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <h5 class="mini-price mb-0">pkr 19,200</h5>
+                            <button class="btn-mini">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+        <!-- Fruits Shop End-->
+
+       <!-- Premium Promotional Offers Section -->
+<section class="promotional-offers py-5" style="background: linear-gradient(135deg, #f8f5f0 0%, #ffffff 100%);">
+    <div class="container py-5">
+        <div class="text-center mb-5">
+            <h2 class="section-title display-5 fw-bold mb-3" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                Exclusive Premium Offers
+            </h2>
+            <p class="lead text-muted mx-auto" style="max-width: 700px;">
+                Limited-time offers on our most sought-after premium dry fruits. Experience luxury at special prices.
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <!-- Offer 1: Ajwa Dates -->
+            <div class="col-md-6 col-lg-4">
+                <div class="offer-card rounded-4 overflow-hidden position-relative">
+                    <div class="offer-badge position-absolute top-0 start-0 z-2 m-4">
+                        <span class="badge bg-gradient-premium px-3 py-2 fw-bold">20% OFF</span>
+                    </div>
+                    <div class="offer-image position-relative">
+                        <div class="image-overlay"></div>
+                        <img src="img/dates.jpg" class="img-fluid w-100 offer-main-img" alt="Premium Ajwa Dates">
+                        <div class="offer-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                            <button class="btn btn-premium rounded-pill px-4 py-3">
+                                <i class="fas fa-gift me-2"></i>Shop Now
+                            </button>
+                        </div>
+                    </div>
+                    <div class="offer-content p-4" style="background: linear-gradient(to bottom, #ffffff, #f8f5f0);">
+                        <h3 class="offer-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                            Ajwa Dates
+                        </h3>
+                        <p class="text-muted mb-3">The King of Dates. Naturally sweet, rich in nutrients, and considered the most premium variety.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="text-decoration-line-through text-muted me-2">₨8,500</span>
+                                <span class="h4 fw-bold text-premium">₨6,800</span>
+                                <small class="d-block text-muted">per kg</small>
+                            </div>
+                            <i class="fas fa-arrow-right text-premium fa-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Offer 2: Premium Walnuts -->
+            <div class="col-md-6 col-lg-4">
+                <div class="offer-card rounded-4 overflow-hidden position-relative">
+                    <div class="offer-badge position-absolute top-0 start-0 z-2 m-4">
+                        <span class="badge bg-gradient-luxury px-3 py-2 fw-bold">FREE DELIVERY</span>
+                    </div>
+                    <div class="offer-image position-relative">
+                        <div class="image-overlay"></div>
+                        <img src="img/Wallnutss.jpg" class="img-fluid w-100 offer-main-img" alt="Premium Walnuts">
+                        <div class="offer-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                            <button class="btn btn-premium rounded-pill px-4 py-3">
+                                <i class="fas fa-shipping-fast me-2"></i>Free Shipping
+                            </button>
+                        </div>
+                    </div>
+                    <div class="offer-content p-4" style="background: linear-gradient(to bottom, #ffffff, #f8f5f0);">
+                        <h3 class="offer-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                            Premium Walnuts
+                        </h3>
+                        <p class="text-muted mb-3">Extra light halves. Rich in Omega-3 and antioxidants. Perfect for brain health.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="h4 fw-bold text-luxury">₨4,200</span>
+                                <small class="d-block text-muted">per kg</small>
+                            </div>
+                            <i class="fas fa-truck text-luxury fa-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Offer 3: Iranian Pistachio -->
+            <div class="col-md-6 col-lg-4">
+                <div class="offer-card rounded-4 overflow-hidden position-relative">
+                    <div class="offer-badge position-absolute top-0 start-0 z-2 m-4">
+                        <span class="badge bg-gradient-special px-3 py-2 fw-bold">30% OFF</span>
+                    </div>
+                    <div class="offer-image position-relative">
+                        <div class="image-overlay"></div>
+                        <img src="img/Pistacho.jpg" class="img-fluid w-100 offer-main-img" alt="Iranian Pistachio">
+                        <div class="offer-overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center">
+                            <button class="btn btn-premium rounded-pill px-4 py-3">
+                                <i class="fas fa-star me-2"></i>Limited Offer
+                            </button>
+                        </div>
+                    </div>
+                    <div class="offer-content p-4" style="background: linear-gradient(to bottom, #ffffff, #f8f5f0);">
+                        <h3 class="offer-title mb-2" style="font-family: 'ChunkFive-Regular', serif; color: #2c3e2c;">
+                            Iranian Pistachio
+                        </h3>
+                        <p class="text-muted mb-3">Kerman variety. Naturally split, large kernels. The finest pistachios in the world.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div>
+                                <span class="text-decoration-line-through text-muted me-2">₨6,500</span>
+                                <span class="h4 fw-bold text-special">₨4,550</span>
+                                <small class="d-block text-muted">per kg</small>
+                            </div>
+                            <i class="fas fa-fire text-special fa-xl"></i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+        <!-- Banner Section Start-->
+        <div class="container-fluid banner bg-secondary my-5">
+            <div class="container py-5">
+                <div class="row g-4 align-items-center">
+                    <div class="col-lg-6">
+                        <div class="py-4">
+                            <h1 class="display-3 text-white">Fresh Exotic Dry Fruits</h1>
+                            <p class="fw-normal display-3 text-dark mb-4">in Our Store</p>
+                            <p class="mb-4 text-dark">We offer the finest selection of premium dry fruits, sourced directly from farms across Pakistan. Experience quality and taste like never before.</p>
+                            <a href="shop.html" class="banner-btn btn border-2 border-white rounded-pill text-dark py-3 px-5">SHOP NOW</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6">
+                        <div class="position-relative">
+                            <img src="img/MIXEDdry fruit.jpg" class="img-fluid w-100 rounded" alt="Mixed Dry Fruits" style="height: 300px; object-fit: cover;">
+                            <div class="d-flex align-items-center justify-content-center bg-white rounded-circle position-absolute" style="width: 140px; height: 140px; top: 0; left: 0;">
+                                <h1 style="font-size: 100px;">1</h1>
+                                <div class="d-flex flex-column">
+                                    <span class="h2 mb-0">30%</span>
+                                    <span class="h4 text-muted mb-0">kg</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Banner Section End -->
+<!-- Bestseller Products Section - Fixed Version -->
+<section class="bestseller-products py-5">
+    <div class="container">
+        <!-- Section Header -->
+        <div class="text-center mb-5">
+            <div class="section-title position-relative d-inline-block mb-4">
+                <h1 class="display-5 fw-semibold text-dark mb-3">Premium Dry Fruits Collection</h1>
+                <div class="position-absolute bottom-0 start-50 translate-middle-x" style="width: 100px;">
+                    <div class="border-top border-primary border-3"></div>
+                    <div class="border-top border-warning border-2 mt-1" style="width: 50px; margin: 0 auto;"></div>
+                </div>
+            </div>
+            <p class="text-muted lead mb-0 mx-auto" style="max-width: 800px;">
+                Handpicked selection of nutrient-rich dry fruits. Each product is organically grown, 
+                carefully dried, and packed to preserve natural goodness and flavor.
+            </p>
+        </div>
+
+        <!-- Products Grid - FIXED ROW STRUCTURE -->
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+            <!-- Product 1: Lotus Seeds -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/lotasneeda1.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Lotus Seeds"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.2</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Lotus Seeds</h5>
+                            <p class="text-muted small mb-3">Premium quality, naturally dried lotus seeds</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star-half-alt text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(24 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨1,400</h4>
+                                <small class="text-muted">per 500g</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 2: Dry Coconut -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/drycoconuta1jpg.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Dry Coconut"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.5</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Dry Coconut</h5>
+                            <p class="text-muted small mb-3">Freshly dried coconut slices</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning-50 small"></i>
+                            </div>
+                            <small class="text-muted">(18 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨2,500</h4>
+                                <small class="text-muted">per kg</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 3: Dried Figs -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/figda1jpg.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Figs"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.3</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Dried Figs</h5>
+                            <p class="text-muted small mb-3">Sweet and nutritious dried figs</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="far fa-star text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(31 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨1,200</h4>
+                                <small class="text-muted">per 500g</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 4: Premium Almonds -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/almonds2.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Almonds"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.8</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Premium Almonds</h5>
+                            <p class="text-muted small mb-3">California almonds, rich in vitamin E</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(42 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨3,200</h4>
+                                <small class="text-muted">per kg</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 5: Iranian Pistachio -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/Pistacho.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Pistachio"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.6</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Iranian Pistachio</h5>
+                            <p class="text-muted small mb-3">Premium Kerman pistachios</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star-half-alt text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(35 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨4,500</h4>
+                                <small class="text-muted">per kg</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 6: Black Raisins -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/raisins.jpg" 
+                                 class="product-image" 
+                                 alt="Organic Raisins"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.4</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Black Raisins</h5>
+                            <p class="text-muted small mb-3">Seedless black raisins, natural sweetness</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="far fa-star text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(28 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨1,100</h4>
+                                <small class="text-muted">per 500g</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 7: Pine Nuts -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/pine-nuts-01.jpg" 
+                                 class="product-image" 
+                                 alt="Premium Pine Nuts"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.7</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Pine Nuts</h5>
+                            <p class="text-muted small mb-3">Italian pine nuts, delicate flavor</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star-half-alt text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(19 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨1,800</h4>
+                                <small class="text-muted">per 250g</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Product 8: Medjool Dates -->
+            <div class="col">
+                <div class="card product-card h-100 border-0 shadow-sm overflow-hidden">
+                    <div class="product-image-container position-relative">
+                        <div class="product-image-wrapper" style="padding-top: 100%; position: relative; background: #f8f9fa;">
+                            <img src="img/dates.jpg" 
+                                 class="product-image" 
+                                 alt="Premium Ajwa Dates"
+                                 style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover;">
+                        </div>
+                        <div class="rating-badge position-absolute top-0 end-0 bg-white rounded-circle shadow-sm m-3">
+                            <div class="d-flex align-items-center justify-content-center p-2">
+                                <span class="text-warning fw-bold">4.9</span>
+                                <small class="text-muted">/5</small>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="card-body d-flex flex-column p-4">
+                        <div class="mb-2">
+                            <span class="badge bg-success bg-opacity-10 text-success mb-2">Organic</span>
+                            <h5 class="card-title fw-semibold mb-2">Medjool Dates</h5>
+                            <p class="text-muted small mb-3">King of dates, soft & juicy</p>
+                        </div>
+                        
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="d-flex me-2">
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                                <i class="fas fa-star text-warning small"></i>
+                            </div>
+                            <small class="text-muted">(56 reviews)</small>
+                        </div>
+                        
+                        <div class="mt-auto d-flex justify-content-between align-items-center">
+                            <div>
+                                <h4 class="text-primary fw-bold mb-0">₨7,000</h4>
+                                <small class="text-muted">per kg</small>
+                            </div>
+                            <button class="btn btn-primary rounded-pill px-3 py-2">
+                                <i class="fas fa-shopping-cart me-1"></i>Add
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+       
+</section>
+
+        <!-- Bestsaler Product End -->
+
+        <!-- Fact Start -->
+        <div class="container-fluid py-5">
+            <div class="container">
+                <div class="bg-light p-5 rounded">
+                    <div class="row g-4 justify-content-center">
+                        <div class="col-md-6 col-lg-6 col-xl-3">
+                            <div class="counter bg-white rounded p-5">
+                                <i class="fa fa-users text-secondary"></i>
+                                <h4>satisfied customers</h4>
+                                <h1>1963</h1>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-6 col-xl-3">
+                            <div class="counter bg-white rounded p-5">
+                                <i class="fa fa-users text-secondary"></i>
+                                <h4>quality of service</h4>
+                                <h1>99%</h1>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-6 col-xl-3">
+                            <div class="counter bg-white rounded p-5">
+                                <i class="fa fa-users text-secondary"></i>
+                                <h4>quality certificates</h4>
+                                <h1>33</h1>
+                            </div>
+                        </div>
+                        <div class="col-md-6 col-lg-6 col-xl-3">
+                            <div class="counter bg-white rounded p-5">
+                                <i class="fa fa-users text-secondary"></i>
+                                <h4>Available Products</h4>
+                                <h1>789</h1>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Fact Start -->
+
+        <!-- Testimonial Start -->
+        <div class="container-fluid testimonial py-5" style="background: #f8f9fa;">
+            <div class="container py-5">
+                <div class="testimonial-header text-center">
+                    <h4 class="text-primary">Customer Testimonials</h4>
+                    <h1 class="display-5 mb-5 text-dark">What Our Customers Say!</h1>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-4">
+                        <div class="testimonial-item bg-white rounded p-4 shadow">
+                            <div class="mb-4 pb-4 border-bottom">
+                                <p class="mb-0">"The quality of almonds is exceptional! Fresh, crunchy, and delivered right to my doorstep. Highly recommended!"</p>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <img src="img/testimonial-1.jpg" class="img-fluid rounded-circle me-3" style="width: 70px; height: 70px;" alt="">
+                                <div>
+                                    <h5 class="text-dark mb-0">Sarah Khan</h5>
+                                    <p class="m-0 text-muted">Karachi</p>
+                                    <div class="d-flex">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-item bg-white rounded p-4 shadow">
+                            <div class="mb-4 pb-4 border-bottom">
+                                <p class="mb-0">"Best cashews I've ever tasted! The packaging was perfect and the delivery was super fast. Will order again!"</p>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <img src="img/testimonial-1.jpg" class="img-fluid rounded-circle me-3" style="width: 70px; height: 70px;" alt="">
+                                <div>
+                                    <h5 class="text-dark mb-0">Ahmed Raza</h5>
+                                    <p class="m-0 text-muted">Lahore</p>
+                                    <div class="d-flex">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="testimonial-item bg-white rounded p-4 shadow">
+                            <div class="mb-4 pb-4 border-bottom">
+                                <p class="mb-0">"Premium quality pistachios at reasonable prices. Their customer service is excellent too. 5 stars!"</p>
+                            </div>
+                            <div class="d-flex align-items-center">
+                                <img src="img/testimonial-1.jpg" class="img-fluid rounded-circle me-3" style="width: 70px; height: 70px;" alt="">
+                                <div>
+                                    <h5 class="text-dark mb-0">Fatima Ali</h5>
+                                    <p class="m-0 text-muted">Islamabad</p>
+                                    <div class="d-flex">
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star text-warning"></i>
+                                        <i class="fas fa-star-half-alt text-warning"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Testimonial End -->
+    </div>
+    <!-- MAIN CONTENT END -->
+
+    <!-- Footer Start -->
+    <div class="footer-container">
+        <div class="footer-content">
+            <!-- Newsletter Section -->
+            <div class="newsletter-section">
+                <div class="row align-items-center">
+                    <div class="col-lg-4">
+                        <div class="footer-logo">
+                            <div class="footer-logo-icon">
+                                <i class="fas fa-seedling fa-2x text-white"></i>
+                            </div>
+                            <div class="footer-logo-text">
+                                <h2>Maru Dry Fruit Bazaar</h2>
+                                <p><i class="fas fa-star text-warning me-1"></i> Premium Quality Since 1995</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="col-lg-5">
+                        <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 1rem;">
+                            Subscribe to get special offers, free giveaways, and exclusive deals.
+                        </p>
+                    </div>
+                    
+                    <div class="col-lg-3">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="Your email address" 
+                                   style="background: rgba(255, 255, 255, 0.1); 
+                                          border: 1px solid rgba(255, 215, 0, 0.3); 
+                                          color: white;
+                                          border-radius: 25px 0 0 25px;">
+                            <button class="btn btn-warning" 
+                                    style="border-radius: 0 25px 25px 0;
+                                           background: linear-gradient(135deg, #FFD700 0%, #FFA500 100%);
+                                           border: 1px solid rgba(255, 215, 0, 0.5);">
+                                Subscribe
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Footer Content -->
+            <div class="footer-grid">
+                <!-- Why Choose Us -->
+                <div>
+                    <h3 class="footer-section-title">Why Choose Us?</h3>
+                    <p style="color: rgba(255, 255, 255, 0.8); line-height: 1.6; margin-bottom: 1.5rem;">
+                        We provide 100% natural, premium quality dry fruits sourced directly from farms. 
+                        Our products are fresh, nutritious, and delivered to your doorstep.
+                    </p>
+                    <a href="#" class="btn" style="
+                        background: transparent;
+                        border: 2px solid #FFD700;
+                        color: #FFD700;
+                        border-radius: 25px;
+                        padding: 0.5rem 1.5rem;
+                        text-decoration: none;
+                        transition: all 0.3s ease;
+                    " onmouseover="this.style.background='#FFD700'; this.style.color='#2c1810';"
+                      onmouseout="this.style.background='transparent'; this.style.color='#FFD700';">
+                        <i class="fas fa-info-circle me-2"></i>Read More
+                    </a>
+                </div>
+
+                <!-- Shop Info -->
+                <div>
+                    <h3 class="footer-section-title">Shop Info</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> About Us</a></li>
+                        <li><a href="contact.html"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Privacy Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Terms & Condition</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Return Policy</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> FAQs & Help</a></li>
+                    </ul>
+                </div>
+
+                <!-- Account -->
+                <div>
+                    <h3 class="footer-section-title">Account</h3>
+                    <ul class="footer-links">
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> My Account</a></li>
+                        <li><a href="shop.html"><i class="fas fa-chevron-right"></i> Shop details</a></li>
+                        <li><a href="cart.html"><i class="fas fa-chevron-right"></i> Shopping Cart</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Wishlist</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Order History</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> International Orders</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact -->
+                <div>
+                    <h3 class="footer-section-title">Contact</h3>
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Garden Karachi, Pakistan</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:PakDryFruitBazaar@gmail.com" 
+                               style="color: rgba(255, 255, 255, 0.8); text-decoration: none;"
+                               onmouseover="this.style.color='#FFD700';"
+                               onmouseout="this.style.color='rgba(255, 255, 255, 0.8)';">
+                                MaruDryFruit@gmail.com
+                            </a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone-alt"></i>
+                            <a href="tel:+923001234567" 
+                               style="color: rgba(255, 255, 255, 0.8); text-decoration: none;"
+                               onmouseover="this.style.color='#FFD700';"
+                               onmouseout="this.style.color='rgba(255, 255, 255, 0.8)';">
+                                +92 300 1234567
+                            </a>
+                        </div>
+                        <div>
+                            <p style="color: rgba(255, 255, 255, 0.8); margin-bottom: 0.5rem;">Payment Methods</p>
+                            <img src="img/payment.png" class="payment-methods" alt="Payment Methods">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Social Media -->
+            <div class="social-icons">
+                <a href="#" class="social-icon">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-youtube"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Copyright Section -->
+    <div class="copyright-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <span style="color: rgba(255, 255, 255, 0.7);">
+                        <a href="#" class="text-decoration-none" style="color: #FFD700; font-weight: 600;">
+                            <i class="fas fa-copyright me-2"></i>
+                            Maru Dry Fruits
+                        </a>, All rights reserved.
+                    </span>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <span style="color: rgba(255, 255, 255, 0.7);">
+                        Designed with <i class="fas fa-heart heart" style="color: #ff4757;"></i> for Fresh Dry Fruits
+                    </span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Back to Top Button -->
+    <a href="#" class="back-to-top">
+        <i class="fa fa-arrow-up"></i>
+    </a>
+
+    <!-- JavaScript Libraries -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.4/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/lightbox/js/lightbox.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Back to top functionality
+        document.querySelector('.back-to-top').addEventListener('click', function(e) {
+            e.preventDefault();
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Show/hide back to top button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('show');
+            } else {
+                backToTop.classList.remove('show');
+            }
+        });
+
+        // Initialize back to top button state
+        window.dispatchEvent(new Event('scroll'));
+        
+        // Add hover effect to navbar indicators
+        document.querySelectorAll('.nav-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const indicator = this.querySelector('.nav-indicator');
+                indicator.style.width = '80%';
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                const indicator = this.querySelector('.nav-indicator');
+                if (!this.classList.contains('active')) {
+                    indicator.style.width = '0';
+                }
+            });
+        });
+        // Optional: Auto-rotate carousel
+document.addEventListener('DOMContentLoaded', function() {
+    const myCarousel = document.getElementById('productCarousel');
+    
+    // Auto rotate every 5 seconds
+    const carousel = new bootstrap.Carousel(myCarousel, {
+        interval: 5000,
+        wrap: true
+    });
+});
+        
+        // Set active nav indicator
+        document.querySelectorAll('.nav-item.active').forEach(item => {
+            const indicator = item.querySelector('.nav-indicator');
+            indicator.style.width = '80%';
+        });
+        // Carousel Navigation JavaScript
+document.addEventListener('DOMContentLoaded', function() {
+    const carousel = document.getElementById('premiumCarousel');
+    const prevBtn = document.querySelector('.carousel-btn-prev');
+    const nextBtn = document.querySelector('.carousel-btn-next');
+    const dots = document.querySelectorAll('.carousel-dot');
+    
+    // Calculate scroll amount (width of one item + gap)
+    const scrollAmount = () => {
+        const itemWidth = carousel.querySelector('.carousel-item').offsetWidth;
+        const gap = 24;
+        return itemWidth + gap;
+    };
+    
+    // Next button click
+    nextBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+        updateActiveDot();
+    });
+    
+    // Previous button click
+    prevBtn.addEventListener('click', () => {
+        carousel.scrollBy({ left: -scrollAmount(), behavior: 'smooth' });
+        updateActiveDot();
+    });
+    
+    // Dot click navigation
+    dots.forEach((dot, index) => {
+        dot.addEventListener('click', () => {
+            const scrollTo = index * scrollAmount();
+            carousel.scrollTo({ left: scrollTo, behavior: 'smooth' });
+            setActiveDot(index);
+        });
+    });
+    
+    // Update active dot based on scroll position
+    function updateActiveDot() {
+        setTimeout(() => {
+            const scrollLeft = carousel.scrollLeft;
+            const itemWidth = scrollAmount();
+            const activeIndex = Math.round(scrollLeft / itemWidth);
+            setActiveDot(activeIndex);
+        }, 300);
+    }
+    
+    // Set active dot
+    function setActiveDot(index) {
+        dots.forEach((dot, i) => {
+            dot.classList.toggle('active', i === index);
+        });
+    }
+    
+    // Auto scroll for demonstration (optional)
+    // setInterval(() => {
+    //     if (carousel.scrollLeft + carousel.offsetWidth >= carousel.scrollWidth) {
+    //         carousel.scrollTo({ left: 0, behavior: 'smooth' });
+    //     } else {
+    //         carousel.scrollBy({ left: scrollAmount(), behavior: 'smooth' });
+    //     }
+    //     updateActiveDot();
+    // }, 5000);
+});
+document.addEventListener('DOMContentLoaded', function() {
+    // Get current page URL
+    const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+    
+    // Get all nav links
+    const navLinks = document.querySelectorAll('.nav-link');
+    
+    // Remove active class from all links
+    navLinks.forEach(link => {
+        link.classList.remove('active');
+        
+        // Check if this link points to current page
+        const linkHref = link.getAttribute('href');
+        if (linkHref === currentPage) {
+            link.classList.add('active');
+        }
+        
+        // Special case for homepage
+        if (currentPage === '' || currentPage === 'index.html' || currentPage === '/') {
+            const homeLink = document.querySelector('a[href="index.html"]');
+            if (homeLink) {
+                navLinks.forEach(l => l.classList.remove('active'));
+                homeLink.classList.add('active');
+            }
+        }
+    });
+    
+    // Also handle dropdown items if needed
+    const dropdownItems = document.querySelectorAll('.dropdown-item');
+    dropdownItems.forEach(item => {
+        const itemHref = item.getAttribute('href');
+        if (itemHref === currentPage) {
+            item.classList.add('active');
+            // Also activate the parent dropdown
+            const parentDropdown = item.closest('.nav-item.dropdown');
+            if (parentDropdown) {
+                const dropdownToggle = parentDropdown.querySelector('.nav-link');
+                dropdownToggle.classList.add('active');
+            }
+        }
+    });
+});
+    </script>
+</body>
+</html>
